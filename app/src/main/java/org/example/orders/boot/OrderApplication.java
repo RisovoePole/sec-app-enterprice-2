@@ -1,12 +1,14 @@
 package org.example.orders.boot;
 
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
+
+@SpringBootApplication
+@ConfigurationPropertiesScan
 public class OrderApplication {
 
-    public String getGreeting() {
-        return "Hello World!";
-    }
-
     public static void main(String[] args) {
-        System.out.println(new OrderApplication().getGreeting());
+        SpringApplication.run(OrderApplication.class, args);
     }
 }
